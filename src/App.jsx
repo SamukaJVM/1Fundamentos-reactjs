@@ -1,4 +1,5 @@
 import './App.css'
+import FirstComponent from './components/FirstComponent'
 
 function App() {
 
@@ -6,6 +7,7 @@ function App() {
     <>
       <div className="App">
         <h1>Fundamentos de React</h1>
+        <FirstComponent />
       </div>
 
     </>
